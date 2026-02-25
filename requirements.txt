@@ -1,3 +1,8 @@
 pylint
 requests
 websocket-client
+numpy
+pandas
+tensorflow==2.15.*
+gspread
+google-auth
